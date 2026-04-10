@@ -1,0 +1,1 @@
+export {initHighlightController} from "./controller/highlightController.ts";

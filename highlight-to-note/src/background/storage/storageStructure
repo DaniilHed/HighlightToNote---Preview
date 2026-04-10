@@ -1,0 +1,5 @@
+
+// Storage Structure:
+// note_<id> → Note
+// noteIndex → string[]
+// notes_<urlKey>   → string[]

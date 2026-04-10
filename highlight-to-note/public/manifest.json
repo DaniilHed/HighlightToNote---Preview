@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Highlight to Note",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["storage", "activeTab", "contextMenus"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "src/pages/popup/popup.html" 
+  },
+  "options_page": "index.html",
+  "icons": {
+    "128": "ext_temp_icon.png"
+  }
+}
