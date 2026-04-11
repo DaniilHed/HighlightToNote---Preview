@@ -4,6 +4,8 @@ A Chrome Extension built with **React, TypeScript, and Vite** that allows users 
 
 This project demonstrates the design and implementation of a scalable, modular Chrome extension that combines modern frontend practices (**React + MVVM**) with a structured backend architecture inside the browser environment. It showcases strong separation of concerns, efficient data handling, and a user-focused experience for capturing and managing knowledge directly from the web.
 
+## 🔹 Functionality
+The extension implements full **CRUD operations** (Create, Read, Update, Delete) through a structured messaging API. Notes are created directly from highlighted text, enriched with metadata, and stored locally. Users can edit notes inline, add annotations, manage tags, and delete entries as needed. The system also includes real-time UI feedback, such as badge counters and dynamic updates, ensuring a responsive and intuitive experience.
 
 ## 🛠 Architecture Overview
 The extension is designed as a layered, modular system that separates concerns across frontend, background logic, and storage, effectively bringing concepts from traditional web application architecture into the Chrome extension environment. It combines a frontend MVVM (Model-View-ViewModel) pattern with a backend pipeline inspired by MVC and service-oriented design, enabling clear data flow, maintainability, and scalability.
@@ -64,13 +66,6 @@ The extension provides a **context-aware popup interface** designed for quick ac
 Users can navigate from a list view into detailed note views, where they can perform real-time inline editing with draft state management, including save and cancel functionality. All changes are reflected instantly through the underlying ViewModel logic.
 
 In addition to the popup, the architecture supports a more scalable **full application view**, enabling advanced features such as sorting, filtering, searching, and organizing notes into collections or folders. The system is designed to handle large volumes of notes while maintaining responsiveness and usability.
-
-
-
-## 🔹 Functionality
-The extension implements full **CRUD operations** (Create, Read, Update, Delete) through a structured messaging API. Notes are created directly from highlighted text, enriched with metadata, and stored locally. Users can edit notes inline, add annotations, manage tags, and delete entries as needed. The system also includes real-time UI feedback, such as badge counters and dynamic updates, ensuring a responsive and intuitive experience.
-
-
 
 ## 🔒 Privacy & Performance
 All data is stored locally using `chrome.storage.local`, ensuring that **user information never leaves the device**. This privacy-first approach is combined with an optimized storage design that minimizes read/write overhead and supports offline usage. Performance is further enhanced through memoization, efficient state management, and selective data loading, allowing the application to scale without compromising speed.
